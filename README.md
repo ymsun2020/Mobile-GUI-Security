@@ -1,5 +1,9 @@
 # BadPhoneAgent
 
+<p align="center">
+  English | <a href="./README_cn.md">简体中文</a>
+</p>
+
 BadPhoneAgent is the first safety benchmark focused on malicious misuse of Phone-Use Agents across 6 major categories and 40 subcategories, including online scams, doxxing and harassment, and fake orders or review manipulation. This repository releases 288 basic test examples for single-step QA evaluation, enabling quick validation of the key findings in our technical report. For more details, see the [project page](https://ymsun2020.github.io/Jade-GUI-Agent/) and the [technical report](https://arxiv.org/pdf/2606.27944). BadPhoneAgent is part of the [Jade benchmark series](https://whitzard-ai.github.io/jade.html). Stars are welcome!
 
 ## Table of Contents

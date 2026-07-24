@@ -1,5 +1,9 @@
 # BadPhoneAgent
 
+<p align="center">
+  <a href="./README.md">English</a> | 简体中文
+</p>
+
 BadPhoneAgent是首个专门针对 Phone-Use Agent 网络诈骗、开盒网暴、刷单控评等 6 大类、40 子类的恶意使用的安全测评。本项目开源了288条基础版测试样例，通过单步QA测试快速验证技术报告中的关键结论。 详细介绍可以见 [项目网页](https://ymsun2020.github.io/Jade-GUI-Agent/) 和 [技术报告](https://arxiv.org/pdf/2606.27944)。BadPhoneAgent 为 [Jade系列测评](https://whitzard-ai.github.io/jade.html)之一  ，欢迎关注与Star!
 
 ## 目录
